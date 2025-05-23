@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ## Meeting Minutes
-- [08-05-2025](Meeting-Minutes/08-05-2025)
+- [08-05-2025](Meeting-Minutes/MM 08 05 2025)
 - [08-05-2025](Meeting-Minutes/08-05-2025)
 
 ## Methodology
