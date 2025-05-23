@@ -2,7 +2,6 @@
 - [Home](Home)
 
 ## Meeting Minutes
-- [Overview](Meeting-Minutes)
 - [2025-05-08](Meeting-Minutes/2025-05-08)
 - [2025-05-22](Meeting-Minutes/2025-05-22)
 
